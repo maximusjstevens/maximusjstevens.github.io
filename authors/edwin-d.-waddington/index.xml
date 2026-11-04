@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Edwin D. Waddington | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/edwin-d.-waddington/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/edwin-d.-waddington/index.xml" rel="self" type="application/rss+xml" />
+    <description>Edwin D. Waddington</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 01 Nov 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Edwin D. Waddington</title>
+      <link>https://maximusjstevens.github.io/authors/edwin-d.-waddington/</link>
+    </image>
+    
+    <item>
+      <title>A new model of dry firn-densification constrained by continuous strain measurements near South Pole</title>
+      <link>https://maximusjstevens.github.io/publication/stevens_new_2023/</link>
+      <pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/stevens_new_2023/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The Greenland Firn Compaction Verification and Reconnaissance (FirnCover) dataset, 2013–2019</title>
+      <link>https://maximusjstevens.github.io/publication/macferrin_greenland_2022/</link>
+      <pubDate>Tue, 01 Mar 2022 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/macferrin_greenland_2022/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Reconstruction of Temperature, Accumulation Rate, and Layer Thinning From an Ice Core at South Pole, Using a Statistical Inverse Method</title>
+      <link>https://maximusjstevens.github.io/publication/kahle_reconstruction_2021/</link>
+      <pubDate>Thu, 01 Jul 2021 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/kahle_reconstruction_2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Effect of horizontal divergence on estimates of firn-air content</title>
+      <link>https://maximusjstevens.github.io/publication/horlings_effect_2021/</link>
+      <pubDate>Thu, 01 Apr 2021 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/horlings_effect_2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The Community Firn Model (CFM) v1.0</title>
+      <link>https://maximusjstevens.github.io/publication/stevens_community_2020/</link>
+      <pubDate>Tue, 01 Sep 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/stevens_community_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Advection and non-climate impacts on the South Pole Ice Core</title>
+      <link>https://maximusjstevens.github.io/publication/fudge_advection_2020/</link>
+      <pubDate>Fri, 01 May 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/fudge_advection_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Holocene Ice‐Flow Speedup in the Vicinity of the South Pole</title>
+      <link>https://maximusjstevens.github.io/publication/lilien_holocene_2018/</link>
+      <pubDate>Sun, 01 Jul 2018 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/lilien_holocene_2018/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Firn Model Intercomparison Experiment (FirnMICE)</title>
+      <link>https://maximusjstevens.github.io/publication/lundin_firn_2017/</link>
+      <pubDate>Thu, 01 Jun 2017 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/lundin_firn_2017/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

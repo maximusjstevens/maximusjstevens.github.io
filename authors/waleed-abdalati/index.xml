@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Waleed Abdalati | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/waleed-abdalati/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/waleed-abdalati/index.xml" rel="self" type="application/rss+xml" />
+    <description>Waleed Abdalati</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 01 Mar 2022 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Waleed Abdalati</title>
+      <link>https://maximusjstevens.github.io/authors/waleed-abdalati/</link>
+    </image>
+    
+    <item>
+      <title>The Greenland Firn Compaction Verification and Reconnaissance (FirnCover) dataset, 2013–2019</title>
+      <link>https://maximusjstevens.github.io/publication/macferrin_greenland_2022/</link>
+      <pubDate>Tue, 01 Mar 2022 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/macferrin_greenland_2022/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

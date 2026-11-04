@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Brooke Medley | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/brooke-medley/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/brooke-medley/index.xml" rel="self" type="application/rss+xml" />
+    <description>Brooke Medley</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Brooke Medley</title>
+      <link>https://maximusjstevens.github.io/authors/brooke-medley/</link>
+    </image>
+    
+    <item>
+      <title>A data assimilation framework for improving greenland ice sheet surface mass balance using simulated gridded ICESat-2 elevation change data</title>
+      <link>https://maximusjstevens.github.io/publication/navari_data_2026/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/navari_data_2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A physics-based Antarctic melt detection technique: combining Advanced Microwave Scanning Radiometer 2, radiative-transfer modeling, and firn modeling</title>
+      <link>https://maximusjstevens.github.io/publication/dattler_physics-based_2024/</link>
+      <pubDate>Thu, 01 Aug 2024 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/dattler_physics-based_2024/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>An evaluation of a physics-based firn model and a semi-empirical firn model across the Greenland Ice Sheet (1980–2020)</title>
+      <link>https://maximusjstevens.github.io/publication/thompson-munson_evaluation_2023/</link>
+      <pubDate>Mon, 01 May 2023 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/thompson-munson_evaluation_2023/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Simulations of firn processes over the Greenland and Antarctic ice sheets: 1980–2021</title>
+      <link>https://maximusjstevens.github.io/publication/medley_simulations_2022/</link>
+      <pubDate>Sat, 01 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/medley_simulations_2022/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ian R. Joughin | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/ian-r.-joughin/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/ian-r.-joughin/index.xml" rel="self" type="application/rss+xml" />
+    <description>Ian R. Joughin</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 01 Nov 2017 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Ian R. Joughin</title>
+      <link>https://maximusjstevens.github.io/authors/ian-r.-joughin/</link>
+    </image>
+    
+    <item>
+      <title>GPS-derived estimates of surface mass balance and ocean-induced basal melt for Pine Island Glacier ice shelf, Antarctica</title>
+      <link>https://maximusjstevens.github.io/publication/shean_gps-derived_2017/</link>
+      <pubDate>Wed, 01 Nov 2017 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/shean_gps-derived_2017/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

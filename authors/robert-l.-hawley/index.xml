@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Robert L. Hawley | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/robert-l.-hawley/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/robert-l.-hawley/index.xml" rel="self" type="application/rss+xml" />
+    <description>Robert L. Hawley</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Robert L. Hawley</title>
+      <link>https://maximusjstevens.github.io/authors/robert-l.-hawley/</link>
+    </image>
+    
+    <item>
+      <title>A single instrument approach to ice flow, surface mass balance, and firn compaction validation in central Greenland</title>
+      <link>https://maximusjstevens.github.io/publication/pickell_single_2026/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/pickell_single_2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Greenland Ice Sheet Elevation Change: Direct Observation of Process and Attribution at Summit</title>
+      <link>https://maximusjstevens.github.io/publication/hawley_greenland_2020/</link>
+      <pubDate>Sun, 01 Nov 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/hawley_greenland_2020/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

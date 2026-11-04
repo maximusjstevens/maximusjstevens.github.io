@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Baptiste Vandecrux | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/baptiste-vandecrux/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/baptiste-vandecrux/index.xml" rel="self" type="application/rss+xml" />
+    <description>Baptiste Vandecrux</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 01 Mar 2022 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Baptiste Vandecrux</title>
+      <link>https://maximusjstevens.github.io/authors/baptiste-vandecrux/</link>
+    </image>
+    
+    <item>
+      <title>The Greenland Firn Compaction Verification and Reconnaissance (FirnCover) dataset, 2013–2019</title>
+      <link>https://maximusjstevens.github.io/publication/macferrin_greenland_2022/</link>
+      <pubDate>Tue, 01 Mar 2022 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/macferrin_greenland_2022/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The firn meltwater Retention Model Intercomparison Project (RetMIP): evaluation of nine firn models at four weather station sites on the Greenland ice sheet</title>
+      <link>https://maximusjstevens.github.io/publication/vandecrux_firn_2020/</link>
+      <pubDate>Sun, 01 Nov 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/vandecrux_firn_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Relating regional and point measurements of accumulation in southwest Greenland</title>
+      <link>https://maximusjstevens.github.io/publication/heilig_relating_2020/</link>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/heilig_relating_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Firn data compilation reveals widespread decrease of firn air content in western Greenland</title>
+      <link>https://maximusjstevens.github.io/publication/vandecrux_firn_2019/</link>
+      <pubDate>Fri, 01 Mar 2019 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/vandecrux_firn_2019/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

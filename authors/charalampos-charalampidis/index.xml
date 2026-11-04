@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Charalampos Charalampidis | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/charalampos-charalampidis/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/charalampos-charalampidis/index.xml" rel="self" type="application/rss+xml" />
+    <description>Charalampos Charalampidis</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Fri, 01 Mar 2019 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Charalampos Charalampidis</title>
+      <link>https://maximusjstevens.github.io/authors/charalampos-charalampidis/</link>
+    </image>
+    
+    <item>
+      <title>Firn data compilation reveals widespread decrease of firn air content in western Greenland</title>
+      <link>https://maximusjstevens.github.io/publication/vandecrux_firn_2019/</link>
+      <pubDate>Fri, 01 Mar 2019 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/vandecrux_firn_2019/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

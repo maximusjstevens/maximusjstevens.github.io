@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Peter Kuipers Munneke | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/peter-kuipers-munneke/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/peter-kuipers-munneke/index.xml" rel="self" type="application/rss+xml" />
+    <description>Peter Kuipers Munneke</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Thu, 01 Feb 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Peter Kuipers Munneke</title>
+      <link>https://maximusjstevens.github.io/authors/peter-kuipers-munneke/</link>
+    </image>
+    
+    <item>
+      <title>Firn on ice sheets</title>
+      <link>https://maximusjstevens.github.io/publication/amory_firn_2024/</link>
+      <pubDate>Thu, 01 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/amory_firn_2024/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The firn meltwater Retention Model Intercomparison Project (RetMIP): evaluation of nine firn models at four weather station sites on the Greenland ice sheet</title>
+      <link>https://maximusjstevens.github.io/publication/vandecrux_firn_2020/</link>
+      <pubDate>Sun, 01 Nov 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/vandecrux_firn_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bayesian calibration of firn densification models</title>
+      <link>https://maximusjstevens.github.io/publication/verjans_bayesian_2020/</link>
+      <pubDate>Tue, 01 Sep 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/verjans_bayesian_2020/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Bradley R. Markle | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/bradley-r.-markle/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/bradley-r.-markle/index.xml" rel="self" type="application/rss+xml" />
+    <description>Bradley R. Markle</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Sun, 01 Jan 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Bradley R. Markle</title>
+      <link>https://maximusjstevens.github.io/authors/bradley-r.-markle/</link>
+    </image>
+    
+    <item>
+      <title>Seasonal temperatures in West Antarctica during the Holocene</title>
+      <link>https://maximusjstevens.github.io/publication/jones_seasonal_2023/</link>
+      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/jones_seasonal_2023/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>High-frequency climate variability in the Holocene from a coastal-dome ice core in east-central Greenland</title>
+      <link>https://maximusjstevens.github.io/publication/hughes_high-frequency_2020/</link>
+      <pubDate>Wed, 01 Jul 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/hughes_high-frequency_2020/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mikaila Mannello | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/mikaila-mannello/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/mikaila-mannello/index.xml" rel="self" type="application/rss+xml" />
+    <description>Mikaila Mannello</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Mikaila Mannello</title>
+      <link>https://maximusjstevens.github.io/authors/mikaila-mannello/</link>
+    </image>
+    
+    <item>
+      <title>Seasonal to decadal evolution of firn properties and impacts on hydrology of the Juneau Icefield</title>
+      <link>https://maximusjstevens.github.io/publication/horlings_seasonal_2026/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/horlings_seasonal_2026/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tyler J. Fudge | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/tyler-j.-fudge/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/tyler-j.-fudge/index.xml" rel="self" type="application/rss+xml" />
+    <description>Tyler J. Fudge</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Fri, 01 May 2020 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Tyler J. Fudge</title>
+      <link>https://maximusjstevens.github.io/authors/tyler-j.-fudge/</link>
+    </image>
+    
+    <item>
+      <title>Advection and non-climate impacts on the South Pole Ice Core</title>
+      <link>https://maximusjstevens.github.io/publication/fudge_advection_2020/</link>
+      <pubDate>Fri, 01 May 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/fudge_advection_2020/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

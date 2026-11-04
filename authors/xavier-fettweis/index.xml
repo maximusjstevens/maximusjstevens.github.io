@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Xavier Fettweis | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/xavier-fettweis/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/xavier-fettweis/index.xml" rel="self" type="application/rss+xml" />
+    <description>Xavier Fettweis</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Xavier Fettweis</title>
+      <link>https://maximusjstevens.github.io/authors/xavier-fettweis/</link>
+    </image>
+    
+    <item>
+      <title>A data assimilation framework for improving greenland ice sheet surface mass balance using simulated gridded ICESat-2 elevation change data</title>
+      <link>https://maximusjstevens.github.io/publication/navari_data_2026/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/navari_data_2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Albedo Data Assimilation Improves Surface Mass Balance Estimates of the Greenland Ice Sheet</title>
+      <link>https://maximusjstevens.github.io/publication/navari_albedo_2026/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/navari_albedo_2026/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

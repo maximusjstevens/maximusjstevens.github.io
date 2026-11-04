@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Denis Felikson | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/denis-felikson/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/denis-felikson/index.xml" rel="self" type="application/rss+xml" />
+    <description>Denis Felikson</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 01 Jun 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Denis Felikson</title>
+      <link>https://maximusjstevens.github.io/authors/denis-felikson/</link>
+    </image>
+    
+    <item>
+      <title>A data assimilation framework for improving greenland ice sheet surface mass balance using simulated gridded ICESat-2 elevation change data</title>
+      <link>https://maximusjstevens.github.io/publication/navari_data_2026/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/navari_data_2026/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

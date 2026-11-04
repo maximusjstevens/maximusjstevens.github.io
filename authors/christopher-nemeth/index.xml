@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Christopher Nemeth | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/christopher-nemeth/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/christopher-nemeth/index.xml" rel="self" type="application/rss+xml" />
+    <description>Christopher Nemeth</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 01 Sep 2020 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Christopher Nemeth</title>
+      <link>https://maximusjstevens.github.io/authors/christopher-nemeth/</link>
+    </image>
+    
+    <item>
+      <title>Bayesian calibration of firn densification models</title>
+      <link>https://maximusjstevens.github.io/publication/verjans_bayesian_2020/</link>
+      <pubDate>Tue, 01 Sep 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/verjans_bayesian_2020/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

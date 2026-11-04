@@ -5,12 +5,284 @@
     <link>https://maximusjstevens.github.io/publication/</link>
       <atom:link href="https://maximusjstevens.github.io/publication/index.xml" rel="self" type="application/rss+xml" />
     <description>Publications</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://maximusjstevens.github.io/img/icon-192.png</url>
       <title>Publications</title>
       <link>https://maximusjstevens.github.io/publication/</link>
     </image>
+    
+    <item>
+      <title>Seasonal to decadal evolution of firn properties and impacts on hydrology of the Juneau Icefield</title>
+      <link>https://maximusjstevens.github.io/publication/horlings_seasonal_2026/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/horlings_seasonal_2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>HydroFirn: A numerical model for large-scale multidimensional firn hydrology</title>
+      <link>https://maximusjstevens.github.io/publication/shadab_hydrofirn_2026/</link>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/shadab_hydrofirn_2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A data assimilation framework for improving greenland ice sheet surface mass balance using simulated gridded ICESat-2 elevation change data</title>
+      <link>https://maximusjstevens.github.io/publication/navari_data_2026/</link>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/navari_data_2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A single instrument approach to ice flow, surface mass balance, and firn compaction validation in central Greenland</title>
+      <link>https://maximusjstevens.github.io/publication/pickell_single_2026/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/pickell_single_2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Albedo Data Assimilation Improves Surface Mass Balance Estimates of the Greenland Ice Sheet</title>
+      <link>https://maximusjstevens.github.io/publication/navari_albedo_2026/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/navari_albedo_2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Uncovering the relationship between climate and firn characteristics on mountain glaciers</title>
+      <link>https://maximusjstevens.github.io/publication/wilson_uncovering_2026/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/wilson_uncovering_2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Direct measurements of firn-density evolution from 2016 to 2022 at Wolverine Glacier, Alaska</title>
+      <link>https://maximusjstevens.github.io/publication/stevens_direct_2024/</link>
+      <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/stevens_direct_2024/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A physics-based Antarctic melt detection technique: combining Advanced Microwave Scanning Radiometer 2, radiative-transfer modeling, and firn modeling</title>
+      <link>https://maximusjstevens.github.io/publication/dattler_physics-based_2024/</link>
+      <pubDate>Thu, 01 Aug 2024 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/dattler_physics-based_2024/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Firn on ice sheets</title>
+      <link>https://maximusjstevens.github.io/publication/amory_firn_2024/</link>
+      <pubDate>Thu, 01 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/amory_firn_2024/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A new model of dry firn-densification constrained by continuous strain measurements near South Pole</title>
+      <link>https://maximusjstevens.github.io/publication/stevens_new_2023/</link>
+      <pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/stevens_new_2023/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Role of Snowfall Versus Air Temperatures for Greenland Ice Sheet Melt‐Albedo Feedbacks</title>
+      <link>https://maximusjstevens.github.io/publication/ryan_role_2023/</link>
+      <pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/ryan_role_2023/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>An evaluation of a physics-based firn model and a semi-empirical firn model across the Greenland Ice Sheet (1980–2020)</title>
+      <link>https://maximusjstevens.github.io/publication/thompson-munson_evaluation_2023/</link>
+      <pubDate>Mon, 01 May 2023 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/thompson-munson_evaluation_2023/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Seasonal temperatures in West Antarctica during the Holocene</title>
+      <link>https://maximusjstevens.github.io/publication/jones_seasonal_2023/</link>
+      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/jones_seasonal_2023/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Simulations of firn processes over the Greenland and Antarctic ice sheets: 1980–2021</title>
+      <link>https://maximusjstevens.github.io/publication/medley_simulations_2022/</link>
+      <pubDate>Sat, 01 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/medley_simulations_2022/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The Greenland Firn Compaction Verification and Reconnaissance (FirnCover) dataset, 2013–2019</title>
+      <link>https://maximusjstevens.github.io/publication/macferrin_greenland_2022/</link>
+      <pubDate>Tue, 01 Mar 2022 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/macferrin_greenland_2022/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Reconstruction of Temperature, Accumulation Rate, and Layer Thinning From an Ice Core at South Pole, Using a Statistical Inverse Method</title>
+      <link>https://maximusjstevens.github.io/publication/kahle_reconstruction_2021/</link>
+      <pubDate>Thu, 01 Jul 2021 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/kahle_reconstruction_2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Numerical experiments on firn isotope diffusion with the Community Firn Model</title>
+      <link>https://maximusjstevens.github.io/publication/gkinis_numerical_2021/</link>
+      <pubDate>Tue, 01 Jun 2021 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/gkinis_numerical_2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Effect of horizontal divergence on estimates of firn-air content</title>
+      <link>https://maximusjstevens.github.io/publication/horlings_effect_2021/</link>
+      <pubDate>Thu, 01 Apr 2021 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/horlings_effect_2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Uncertainty in East Antarctic Firn Thickness Constrained Using a Model Ensemble Approach</title>
+      <link>https://maximusjstevens.github.io/publication/verjans_uncertainty_2021/</link>
+      <pubDate>Thu, 01 Apr 2021 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/verjans_uncertainty_2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Greenland Ice Sheet Elevation Change: Direct Observation of Process and Attribution at Summit</title>
+      <link>https://maximusjstevens.github.io/publication/hawley_greenland_2020/</link>
+      <pubDate>Sun, 01 Nov 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/hawley_greenland_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The firn meltwater Retention Model Intercomparison Project (RetMIP): evaluation of nine firn models at four weather station sites on the Greenland ice sheet</title>
+      <link>https://maximusjstevens.github.io/publication/vandecrux_firn_2020/</link>
+      <pubDate>Sun, 01 Nov 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/vandecrux_firn_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bayesian calibration of firn densification models</title>
+      <link>https://maximusjstevens.github.io/publication/verjans_bayesian_2020/</link>
+      <pubDate>Tue, 01 Sep 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/verjans_bayesian_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The Community Firn Model (CFM) v1.0</title>
+      <link>https://maximusjstevens.github.io/publication/stevens_community_2020/</link>
+      <pubDate>Tue, 01 Sep 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/stevens_community_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Firn cold content evolution at nine sites on the Greenland ice sheet between 1998 and 2017</title>
+      <link>https://maximusjstevens.github.io/publication/vandecrux_firn_2020-1/</link>
+      <pubDate>Sat, 01 Aug 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/vandecrux_firn_2020-1/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>High-frequency climate variability in the Holocene from a coastal-dome ice core in east-central Greenland</title>
+      <link>https://maximusjstevens.github.io/publication/hughes_high-frequency_2020/</link>
+      <pubDate>Wed, 01 Jul 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/hughes_high-frequency_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Advection and non-climate impacts on the South Pole Ice Core</title>
+      <link>https://maximusjstevens.github.io/publication/fudge_advection_2020/</link>
+      <pubDate>Fri, 01 May 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/fudge_advection_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Relating regional and point measurements of accumulation in southwest Greenland</title>
+      <link>https://maximusjstevens.github.io/publication/heilig_relating_2020/</link>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/heilig_relating_2020/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Rapid expansion of Greenland’s low-permeability ice slabs</title>
+      <link>https://maximusjstevens.github.io/publication/macferrin_rapid_2019/</link>
+      <pubDate>Sun, 01 Sep 2019 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/macferrin_rapid_2019/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Development of physically based liquid water schemes for Greenland firn-densification models</title>
+      <link>https://maximusjstevens.github.io/publication/verjans_development_2019/</link>
+      <pubDate>Mon, 01 Jul 2019 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/verjans_development_2019/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Firn data compilation reveals widespread decrease of firn air content in western Greenland</title>
+      <link>https://maximusjstevens.github.io/publication/vandecrux_firn_2019/</link>
+      <pubDate>Fri, 01 Mar 2019 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/vandecrux_firn_2019/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Holocene Ice‐Flow Speedup in the Vicinity of the South Pole</title>
+      <link>https://maximusjstevens.github.io/publication/lilien_holocene_2018/</link>
+      <pubDate>Sun, 01 Jul 2018 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/lilien_holocene_2018/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>GPS-derived estimates of surface mass balance and ocean-induced basal melt for Pine Island Glacier ice shelf, Antarctica</title>
+      <link>https://maximusjstevens.github.io/publication/shean_gps-derived_2017/</link>
+      <pubDate>Wed, 01 Nov 2017 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/shean_gps-derived_2017/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Firn Model Intercomparison Experiment (FirnMICE)</title>
+      <link>https://maximusjstevens.github.io/publication/lundin_firn_2017/</link>
+      <pubDate>Thu, 01 Jun 2017 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/lundin_firn_2017/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Inferring Firn Permeability from Pneumatic Testing: A Case Study on the Greenland Ice Sheet</title>
+      <link>https://maximusjstevens.github.io/publication/sommers_inferring_2017/</link>
+      <pubDate>Wed, 01 Mar 2017 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/sommers_inferring_2017/</guid>
+      <description></description>
+    </item>
     
   </channel>
 </rss>

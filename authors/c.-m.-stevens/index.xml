@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>C. M. Stevens | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/c.-m.-stevens/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/c.-m.-stevens/index.xml" rel="self" type="application/rss+xml" />
+    <description>C. M. Stevens</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 01 Nov 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>C. M. Stevens</title>
+      <link>https://maximusjstevens.github.io/authors/c.-m.-stevens/</link>
+    </image>
+    
+    <item>
+      <title>Role of Snowfall Versus Air Temperatures for Greenland Ice Sheet Melt‐Albedo Feedbacks</title>
+      <link>https://maximusjstevens.github.io/publication/ryan_role_2023/</link>
+      <pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/ryan_role_2023/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Uncertainty in East Antarctic Firn Thickness Constrained Using a Model Ensemble Approach</title>
+      <link>https://maximusjstevens.github.io/publication/verjans_uncertainty_2021/</link>
+      <pubDate>Thu, 01 Apr 2021 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/verjans_uncertainty_2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Firn cold content evolution at nine sites on the Greenland ice sheet between 1998 and 2017</title>
+      <link>https://maximusjstevens.github.io/publication/vandecrux_firn_2020-1/</link>
+      <pubDate>Sat, 01 Aug 2020 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/vandecrux_firn_2020-1/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Rapid expansion of Greenland’s low-permeability ice slabs</title>
+      <link>https://maximusjstevens.github.io/publication/macferrin_rapid_2019/</link>
+      <pubDate>Sun, 01 Sep 2019 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/macferrin_rapid_2019/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

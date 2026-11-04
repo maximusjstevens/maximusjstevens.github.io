@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>William H. G. Roberts | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/william-h.-g.-roberts/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/william-h.-g.-roberts/index.xml" rel="self" type="application/rss+xml" />
+    <description>William H. G. Roberts</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Sun, 01 Jan 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>William H. G. Roberts</title>
+      <link>https://maximusjstevens.github.io/authors/william-h.-g.-roberts/</link>
+    </image>
+    
+    <item>
+      <title>Seasonal temperatures in West Antarctica during the Holocene</title>
+      <link>https://maximusjstevens.github.io/publication/jones_seasonal_2023/</link>
+      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/jones_seasonal_2023/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

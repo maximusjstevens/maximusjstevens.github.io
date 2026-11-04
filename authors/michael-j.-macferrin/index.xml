@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Michael J. MacFerrin | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/authors/michael-j.-macferrin/</link>
+      <atom:link href="https://maximusjstevens.github.io/authors/michael-j.-macferrin/index.xml" rel="self" type="application/rss+xml" />
+    <description>Michael J. MacFerrin</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 01 Mar 2022 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Michael J. MacFerrin</title>
+      <link>https://maximusjstevens.github.io/authors/michael-j.-macferrin/</link>
+    </image>
+    
+    <item>
+      <title>The Greenland Firn Compaction Verification and Reconnaissance (FirnCover) dataset, 2013–2019</title>
+      <link>https://maximusjstevens.github.io/publication/macferrin_greenland_2022/</link>
+      <pubDate>Tue, 01 Mar 2022 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/macferrin_greenland_2022/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Inferring Firn Permeability from Pneumatic Testing: A Case Study on the Greenland Ice Sheet</title>
+      <link>https://maximusjstevens.github.io/publication/sommers_inferring_2017/</link>
+      <pubDate>Wed, 01 Mar 2017 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/publication/sommers_inferring_2017/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

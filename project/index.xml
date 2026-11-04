@@ -5,12 +5,20 @@
     <link>https://maximusjstevens.github.io/project/</link>
       <atom:link href="https://maximusjstevens.github.io/project/index.xml" rel="self" type="application/rss+xml" />
     <description>Projects</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 10 Dec 2019 13:00:03 -0800</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 04 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://maximusjstevens.github.io/img/icon-192.png</url>
       <title>Projects</title>
       <link>https://maximusjstevens.github.io/project/</link>
     </image>
+    
+    <item>
+      <title>PolarMERRA</title>
+      <link>https://maximusjstevens.github.io/project/polarmerra/</link>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/project/polarmerra/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Community Firn Model</title>
