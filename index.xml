@@ -5,12 +5,24 @@
     <link>https://maximusjstevens.github.io/</link>
       <atom:link href="https://maximusjstevens.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Max Stevens</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 04 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 08 Dec 2026 14:15:00 +0000</lastBuildDate>
     <image>
       <url>https://maximusjstevens.github.io/img/icon-192.png</url>
       <title>Max Stevens</title>
       <link>https://maximusjstevens.github.io/</link>
     </image>
+    
+    <item>
+      <title>Quantifying uncertainty in modeled firn meltwater processes with the Community Firn Model</title>
+      <link>https://maximusjstevens.github.io/agu2026/</link>
+      <pubDate>Tue, 08 Dec 2026 14:15:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/agu2026/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://maximusjstevens.github.io/agu2026/Stevens_AGU_2026_poster.pdf&#34;&gt;&lt;strong&gt;Download the poster (PDF)&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://maximusjstevens.github.io/agu2026/Stevens_AGU_2026_poster.pdf&#34;&gt;&lt;img src=&#34;https://maximusjstevens.github.io/agu2026/poster-preview.jpg&#34; alt=&#34;AGU 2026 poster: Quantifying uncertainty in modeled firn meltwater processes with the Community Firn Model&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Click the image to open the full-resolution PDF.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Questions or comments? Email &lt;a href=&#34;mailto:maxstev@umd.edu&#34;&gt;maxstev@umd.edu&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>PolarMERRA</title>
@@ -325,6 +337,14 @@
     </item>
     
     <item>
+      <title>Presentations</title>
+      <link>https://maximusjstevens.github.io/talks/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/talks/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Projects</title>
       <link>https://maximusjstevens.github.io/projects/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -337,14 +357,6 @@
       <link>https://maximusjstevens.github.io/publications/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://maximusjstevens.github.io/publications/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Talks</title>
-      <link>https://maximusjstevens.github.io/talks/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://maximusjstevens.github.io/talks/</guid>
       <description></description>
     </item>
     

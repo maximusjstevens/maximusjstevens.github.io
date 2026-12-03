@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Poster | Max Stevens</title>
+    <link>https://maximusjstevens.github.io/tags/poster/</link>
+      <atom:link href="https://maximusjstevens.github.io/tags/poster/index.xml" rel="self" type="application/rss+xml" />
+    <description>Poster</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 08 Dec 2026 14:15:00 +0000</lastBuildDate>
+    <image>
+      <url>https://maximusjstevens.github.io/img/icon-192.png</url>
+      <title>Poster</title>
+      <link>https://maximusjstevens.github.io/tags/poster/</link>
+    </image>
+    
+    <item>
+      <title>Quantifying uncertainty in modeled firn meltwater processes with the Community Firn Model</title>
+      <link>https://maximusjstevens.github.io/agu2026/</link>
+      <pubDate>Tue, 08 Dec 2026 14:15:00 +0000</pubDate>
+      <guid>https://maximusjstevens.github.io/agu2026/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://maximusjstevens.github.io/agu2026/Stevens_AGU_2026_poster.pdf&#34;&gt;&lt;strong&gt;Download the poster (PDF)&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://maximusjstevens.github.io/agu2026/Stevens_AGU_2026_poster.pdf&#34;&gt;&lt;img src=&#34;https://maximusjstevens.github.io/agu2026/poster-preview.jpg&#34; alt=&#34;AGU 2026 poster: Quantifying uncertainty in modeled firn meltwater processes with the Community Firn Model&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Click the image to open the full-resolution PDF.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Questions or comments? Email &lt;a href=&#34;mailto:maxstev@umd.edu&#34;&gt;maxstev@umd.edu&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
